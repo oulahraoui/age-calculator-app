@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,700;1,400;1,800&display=swap");
+
+:root {
+  --purple: hsl(259, 100%, 65%);
+  --red: hsl(0, 100%, 67%);
+  --White: hsl(0, 100%, 100%);
+  --Grey-100: hsl(0, 0%, 94%);
+  --Grey-200: hsl(0, 0%, 86%);
+  --Grey-500: hsl(0, 1%, 44%);
+  --Black: hsl(0, 0%, 0%);
+  font-size: 32px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  background-color: var(--Grey-100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 0.5rem;
+  line-height: 1.2;
+}
+
+.card {
+  max-width: 650px;
+  padding: 1.5rem;
+  background-color: var(--White);
+  border-radius: 0.75rem;
+  border-bottom-right-radius: 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.275rem;
+  min-width: 300px;
+}
+
+.inputs {
+  display: flex;
+  gap: 0.5rem;
+  width: 78%;
+  position: relative;
+}
+
+a {
+  color: var(--purple);
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 0.33rem 0.44rem;
+  font-weight: 800;
+  border-radius: 0.25rem;
+  border: 1px solid var(--Grey-200);
+  margin-top: 5px;
+}
+
+input:focus {
+  outline: 1px solid var(--purple);
+}
+
+label {
+  color: var(--Grey-500);
+  letter-spacing: 2px;
+  font-size: 0.5rem;
+  font-weight: 700;
+}
+
+.result {
+  padding-top: 1.66rem;
+  border-top: 1px solid hsl(0, 0%, 86%);
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--Black);
+  font-style: italic;
+}
+
+.result span {
+  color: var(--purple);
+}
+
+.submit {
+  position: absolute;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--purple);
+  right: -125px;
+  bottom: -80px;
+}
+
+.submit:active {
+  background-color: var(--Black);
+  cursor: pointer;
+}
+
+.error {
+  margin-top: 5px;
+  color: var(--red);
+  font-size: 0.5rem;
+  font-weight: none;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    padding: 3rem 1rem;
+    gap: 4rem;
+  }
+  .inputs {
+    width: 100%;
+  }
+  input {
+    font-size: 22px;
+  }
+  .submit {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: -102px;
+  }
+}
+
+a:visited {
+  color: var(--purple);
+}
+
+a:hover {
+  color: hsla(259, 100%, 65%, 0.8);
+}
